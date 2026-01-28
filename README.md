@@ -19,7 +19,8 @@ The main challenge was handling multiple validation errors for a single user, wh
 ## 4. Output Screenshots
 Below is the screenshot showing the validation results printed in the console.
 
-![Output Screenshot](screenshots/output.png)
+![Output Screenshot](/output.png)
 
 ## 5. Future Improvements
 With more time, I would add regex-based email validation and export validation results to a report file.
+
